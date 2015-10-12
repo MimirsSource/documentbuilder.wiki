@@ -6,8 +6,8 @@ A documentation will follow as the development progresses ...
 At the moment it is just a multi channel template engine based on velocity and data inserted in a flexible json structure.
 There is a properties file called template.properties in the config folder. Here you can define document types (typeids) and output formats (channelids) for them:
 
-typeids=test, cv, book
-channelids=html, latex
+* typeids=test, cv, book
+* channelids=html, latex
 
 The folder configuration is optional - there is a default behavior for it.
 
@@ -22,7 +22,7 @@ What I would like to create is a tool/environment that automatically assembles d
 
 This is supposed to become the core tool of the process I'm experimenting on.
 My idea is to make it executable form different places
-- as maven and gradle plugin
-- from the web (that's why I used json for the input data)
+* as maven and gradle plugin
+* from the web (that's why I used json for the input data)
 
 OK - more will follow soon ...
